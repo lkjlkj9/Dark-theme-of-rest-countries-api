@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Rest-countries-api</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
 </head>
 <body>
     <header> 
@@ -15,30 +16,30 @@
         <input type="radio" value="Light Mode" name="mode" id="mode">
 
         </label>
-
     </header>
+
+        <div class="forms">
+            <form action="" method="get" id="search">
+                <label class="search__label"> 
+            <img src="img/Shape.svg" alt=""><input placeholder="Search for a country… " type="text" name="search"></label>
+            </form>
+
+            <form action="" id="filter">
+                <select name="search" id="filter__items">
+                    <option value="">Filter by Region</option>
+                    <option value="Africa">Africa</option>
+                    <option value="America">America</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Oceania">Oceania</option>
+                    
+                </select>                          
+            </form>
+        </div>
+
     
-    <main>
-        <form action="" method="get" id="search">
-            <label class="search__label"> 
-           <img src="img/Shape.svg" alt=""><input placeholder="Search for a country… " type="text" name="search"></label>
-        </form>
 
-        <form action="" id="filter">
-            <select name="search" id="filter__items">
-                <option value="">Filter by Region</option>
-                <option value="Africa">Africa</option>
-                <option value="America">America</option>
-                <option value="Asia">Asia</option>
-                <option value="Europe">Europe</option>
-                <option value="Oceania">Oceania</option>
-                
-           </select> 
-                
-            
-        </form>
-
-        <div class="countries">
+          <div class="countries">
             <div class="countries__item">
                 <img src="img/Flag_of_Germany.png" alt="Flag_of_Germany" class="countries__flag">
                 <div class="countries__info">
@@ -134,7 +135,6 @@
             
         </div>
 
-    </main>
 
 
 </body>
